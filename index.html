@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>ส่วนประกอบแผงโซล่าเซลล์</title>
+<style>
+    body {
+        font-family: 'Tahoma', 'Arial Unicode MS', 'Thonburi', 'Garuda', sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #f8fafc;
+        color: #334155;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+    }
+    .container {
+        width: 100%;
+        max-width: 1100px;
+        background: white;
+        padding: 40px;
+        border-radius: 16px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        display: flex;
+        gap: 30px;
+    }
+    .left-col {
+        width: 50%;
+    }
+    .right-col {
+        width: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .title {
+        font-size: 28pt;
+        color: #0f172a;
+        margin-bottom: 5px;
+        font-weight: bold;
+    }
+    .subtitle {
+        font-size: 14pt;
+        color: #64748b;
+        margin-bottom: 20px;
+        padding-bottom: 15px;
+        border-bottom: 2px solid #e2e8f0;
+    }
+    .component {
+        margin-bottom: 18px;
+        font-size: 11pt;
+        line-height: 1.5;
+    }
+    .c-num {
+        display: inline-block;
+        background-color: #0284c7;
+        color: white;
+        border-radius: 50%;
+        width: 26px;
+        height: 26px;
+        text-align: center;
+        line-height: 26px;
+        font-size: 11pt;
+        font-weight: bold;
+        margin-right: 8px;
+    }
+    .c-name {
+        font-weight: bold;
+        color: #0369a1;
+        font-size: 13pt;
+    }
+    .desc {
+        padding-left: 38px;
+        color: #475569;
+        font-size: 11pt;
+        margin-top: 4px;
+    }
+    .img-box img {
+        max-width: 100%;
+        border-radius: 12px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    }
+    /* รองรับการเปิดบนมือถือ */
+    @media (max-width: 768px) {
+        .container {
+            flex-direction: column-reverse;
+            padding: 20px;
+        }
+        .left-col, .right-col {
+            width: 100%;
+        }
+        .title {
+            font-size: 20pt;
+        }
+    }
+</style>
+</head>
+<body>
+    <div class="container">
+        <div class="left-col">
+            <div class="title">ส่วนประกอบแผงโซล่าเซลล์</div>
+            <div class="subtitle">(Solar Panel Structure & Components)</div>
+            
+            <div class="component">
+                <span class="c-num">1</span> <span class="c-name">Aluminum Frame (กรอบอลูมิเนียม)</span><br>
+                <div class="desc">โครงสร้างภายนอกที่เพิ่มความแข็งแรงทนทานและป้องกันการกระแทก</div>
+            </div>
+            <div class="component">
+                <span class="c-num">2</span> <span class="c-name">Tempered Glass (กระจกนิรภัย)</span><br>
+                <div class="desc">ชั้นปกป้องเซลล์แสงอาทิตย์ ยอมให้แสงผ่านได้ดี ทนต่อลูกเห็บและแรงดันลม</div>
+            </div>
+            <div class="component">
+                <span class="c-num">3</span> <span class="c-name">Upper Encapsulant (ฟิล์ม EVA ชั้นบน)</span><br>
+                <div class="desc">วัสดุประสานเพื่อยึดเกาะกระจกกับเซลล์ และช่วยป้องกันความชื้น</div>
+            </div>
+            <div class="component">
+                <span class="c-num">4</span> <span class="c-name">Photovoltaic Cells (เซลล์แสงอาทิตย์)</span><br>
+                <div class="desc">ส่วนสำคัญที่สุด ทำหน้าที่เปลี่ยนพลังงานแสงอาทิตย์ให้เป็นพลังงานไฟฟ้ากระแสตรง (DC)</div>
+            </div>
+            <div class="component">
+                <span class="c-num">5</span> <span class="c-name">Lower Encapsulant (ฟิล์ม EVA ชั้นล่าง)</span><br>
+                <div class="desc">ชั้นประสานด้านล่าง ป้องกันความชื้นและลดแรงกระแทกจากด้านหลัง</div>
+            </div>
+            <div class="component">
+                <span class="c-num">6</span> <span class="c-name">Polymer Backsheet (แผ่นฟิล์มด้านหลัง)</span><br>
+                <div class="desc">แผ่นฉนวนป้องกันน้ำ ฝุ่น และรอยขีดข่วนจากสภาพแวดล้อมภายนอก</div>
+            </div>
+            <div class="component">
+                <span class="c-num">7</span> <span class="c-name">Junction Box (กล่องพักสายไฟ)</span><br>
+                <div class="desc">จุดรวมและเชื่อมต่อสายไฟ (มี Diode ป้องกันไฟย้อน) เพื่อนำกระแสไฟฟ้าไปใช้งาน</div>
+            </div>
+        </div>
+        <div class="right-col">
+            <div class="img-box">
+                <img src="image_4120bf.png" alt="Solar Panel Components">
+            </div>
+        </div>
+    </div>
+</body>
+</html>
